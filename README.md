@@ -1,4 +1,4 @@
-# HYY 👋 I'm Prakash Ray,:
+# hyy👋 I'm Prakash Ray :
 👨‍💻 Learning Java, Javascript, C++, python and their frameworks..<br>🧠 Practicing DSA and solving problems on LEETcode.<br>🗄️ Exploring Databases(PostGre, SQL, MongoDB, Redis) and Backed development.<br>📚 Have chull to learn, experiment and grow in the tech fields.<br>"Learning, Building and Growing Every Day 🛸"
 
 
